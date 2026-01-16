@@ -94,8 +94,8 @@ class BakongKHQRService:
             # Generate deeplink
             deeplink = self.khqr.generate_deeplink(
                 qr_data,
-                callback=f"https://your-domain.com/payment/verify/{md5_hash}",
-                appIconUrl="https://your-domain.com/logo.png",
+                callback=f"https://heanghomelab.taila69fe5.ts.net/payment/verify/{md5_hash}",
+                appIconUrl="https://heanghomelab.taila69fe5.ts.net/logo.png",
                 appName="HousingAnalyzer"
             )
             
